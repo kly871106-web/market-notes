@@ -32,15 +32,15 @@ async function fetchJson(path) {
 function translateResearchTitles(payload) {
   if (!Array.isArray(payload?.items)) return payload;
   const translations = [
-    [/^Research Consumers Write a New Prescription for Healthcare\\b/i, "消费者正在重新定义医疗保健：美国人更主动参与医疗选择并承担费用"],
-    [/^Outlooks?\\s+US Stocks Are Predicted to Extend Their Historic Rally as Gains Moderate\\b/i, "市场展望：美股历史性涨势预计延续，但上涨速度趋于温和"],
+    [/^Research Consumers Write a New Prescription for Healthcare\b/i, "消费者正在重新定义医疗保健：美国人更主动参与医疗选择并承担费用"],
+    [/^Outlooks?\s+US Stocks Are Predicted to Extend Their Historic Rally as Gains Moderate\b/i, "市场展望：美股历史性涨势预计延续，但上涨速度趋于温和"],
     [/Talks at GS.*Jimmy Pitaro.*New Playbook for Sports Fans/i, "高盛对话：ESPN负责人吉米·皮塔罗谈体育迷体验新玩法"],
     [/^Europe, Middle East, and Africa$/i, "欧洲、中东和非洲"],
   ];
   return {
     ...payload,
     items: payload.items.map((item) => {
-      const title = String(item.title || "").replace(/\\s+/g, " ").trim();
+      const title = String(item.title || "").replace(/\s+/g, " ").trim();
       const translated = translations.find(([pattern]) => pattern.test(title));
       return translated ? { ...item, title: translated[1] } : item;
     }),
