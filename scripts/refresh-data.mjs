@@ -36,6 +36,17 @@ function translateResearchTitles(payload) {
     [/^Outlooks?\s+US Stocks Are Predicted to Extend Their Historic Rally as Gains Moderate\b/i, "市场展望：美股历史性涨势预计延续，但上涨速度趋于温和"],
     [/Talks at GS.*Jimmy Pitaro.*New Playbook for Sports Fans/i, "高盛对话：ESPN负责人吉米·皮塔罗谈体育迷体验新玩法"],
     [/^Europe, Middle East, and Africa$/i, "欧洲、中东和非洲"],
+    [/^Investment Banking\s*&\s*Global Capital Markets$/i, "投资银行与全球资本市场"],
+    [/What.s Driving Healthcare Growth/i, "什么因素正在推动医疗健康行业增长？"],
+    [/^Products\s*&\s*Solutions$/i, "产品与解决方案"],
+    [/^All Investment Management$/i, "全部投资管理服务"],
+    [/^Global Investment Research$/i, "全球投资研究"],
+    [/^Artificial Intelligence$/i, "人工智能"],
+    [/^Alternative and Private Markets$/i, "另类投资与私募市场"],
+    [/^Skip to main content$/i, "跳转至正文"],
+    [/^Global Corporate Banking$/i, "全球企业银行业务"],
+    [/^Financial Sponsors$/i, "财务投资机构"],
+    [/^Investment Banking$/i, "投资银行业务"],
   ];
   return {
     ...payload,
