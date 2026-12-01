@@ -1,106 +1,136 @@
-şŠmş&yºŞÃòân¶«Ëñè™æë{Ü™ßì…éez{ì†X§{_?n)ÿ¦Ã©z¶­Š‰ç¢Ú^®h­µçZ[\ÜÈZÙ\‹™XYš[KÜš]Qš[HHœ›ÛH››ÙN™œËÜ›ÛZ\Ù\ÈÂš[\ÜÈ\›˜[YK™\ÛÛ™HHœ›ÛH››ÙNœ]Âš[\ÜÈš[UT“Ô]Hœ›ÛH››ÙN\›Â‚˜ÛÛœİ›ÛİH™\ÛÛ™J\›˜[YJš[UT“Ô]
-[\Ü›Y]K\›
-JK‹‹ˆŠNÂ˜ÛÛœİİ]]\ˆH™\ÛÛ™J›ÛİœX›XËÙ]KÜÛ˜\ÚİÈŠNÂ˜ÛÛœİ\SÜšYÚ[ˆH
-›ØÙ\ÜË™[‹“PT’ÑUÑUWÓÔ’QÒSˆšÎ‹ËÛX\šÙ][›İ\ËXÌŒKœİYØ\][\NL‹˜Ú]ÜœÚ]HŠKœ™\XÙJ×ÉËˆŠNÂ˜ÛÛœİXY\œÈHÈ\Ù\‹XYÙ[ˆ“X\šÙ]›İ\ÔÛ˜\ÚİÌKŒ
+import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { dirname, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
 
-ÜX›XÈX\šÙ]\Ú›Ø\™
-HˆNÂ‚˜]ØZ]ZÙ\Šİ]]\‹È™Xİ\œÚ]™NˆYHJNÂ‚˜\Ş[˜È[˜İ[Ûˆ™XY™]š[İ\Ê˜[YJHÂˆHÈ™]\›ˆ”ÓÓ‹œ\œÙJ]ØZ]™XYš[J™\ÛÛ™Jİ]]\‹	Û˜[Y_KšœÛÛ˜
-K]ŠJNÈBˆØ]ÚÈ™]\›ˆ[ÈBŸB‚˜\Ş[˜È[˜İ[Ûˆ™]ÚœÛÛŠ]
-HÂˆ]\İ\œ›ÜÂˆ›Üˆ
-]][\HÈ][\ÎÈ][\
-ÏHJHÂˆHÂˆÛÛœİ™\ÜÛœÙHH]ØZ]™]Ú
-™]ÈT“
-]	Ø\SÜšYÚ[ŸKØ
-KÈXY\œËÚYÛ˜[ˆX›ÜÚYÛ˜[[Y[İ]
-Œ
-HJNÂˆYˆ
-\™\ÜÛœÙK›ÚÊH›İÈ™]È\œ›ÜŠ	Ü™\ÜÛœÙKœİ]\ßX
-NÂˆ™]\›ˆ]ØZ]™\ÜÛœÙKšœÛÛŠ
-NÂˆHØ]Ú
-\œ›ÜŠHÂˆ\İ\œ›ÜˆH\œ›ÜÂˆYˆ
-][\ŠH]ØZ]™]È›ÛZ\ÙJ
-™\ÛÛ™Q[^JHOˆÙ][Y[İ]
-™\ÛÛ™Q[^KLŒ
-ˆ
-][\
-ÈJJJNÂˆBˆBˆ›İÈ\İ\œ›Üˆ™]È\œ›ÜŠ™™]Ú˜Z[YŠNÂŸB‚˜\Ş[˜È[˜İ[Ûˆ\]J˜[YK]˜[˜XÚÈHßJHÂˆHÂˆÛÛœİ^[ØYH]ØZ]™]ÚœÛÛŠ]
-NÂˆ]ØZ]Üš]Qš[J™\ÛÛ™Jİ]]\‹	Û˜[Y_KšœÛÛ˜
-K	Ò”ÓÓ‹œİš[™ÚYJ^[ØY[Š_W˜
-NÂˆÛÛœÛÛK›ÙÊ	Û˜[Y_Nˆ™Yœ™\ÚY
-NÂˆ™]\›ˆ^[ØYÂˆHØ]Ú
-\œ›ÜŠHÂˆÛÛœİ™]š[İ\ÈH]ØZ]™XY™]š[İ\Ê˜[YJNÂˆYˆ
-™]š[İ\ÊHÂˆÛÛœÛÛKØ\›Š	Û˜[Y_NˆÙY\[™È™]š[İ\ÈÛ˜\Úİ
-	Ù\œ›Ü‹›Y\ÜØYÙ_JX
-NÂˆ™]\›ˆ™]š[İ\ÎÂˆBˆÛÛœİ^[ØYHÈ‹‹™˜[˜XÚË™]ÚY]ˆ[İ[NˆYK\œ›Üˆ¹ak9o 9¥l9£k¹®¤9¦ ¹¥í¹¥è9¬åz+îùcåˆˆNÂˆ]ØZ]Üš]Qš[J™\ÛÛ™Jİ]]\‹	Û˜[Y_KšœÛÛ˜
-K	Ò”ÓÓ‹œİš[™ÚYJ^[ØY[Š_W˜
-NÂˆÛÛœÛÛKØ\›Š	Û˜[Y_NˆÜ›İH[\H˜[˜XÚÈ
-	Ù\œ›Ü‹›Y\ÜØYÙ_JX
-NÂˆ™]\›ˆ^[ØYÂˆBŸB‚˜ÛÛœİ›ØœÈHÂˆÈ›™]ÜÈ‹‹Ø\KÛ™]ÜÏØ˜]ÚL‹È][\Îˆ×KÛİ\˜Ù\Îˆ×HWKˆÈœ™\ÙX\˜Ú‹‹Ø\KÜ™\ÙX\˜Ú‹È][\Îˆ×KÛİ\˜Ù\Îˆ×HWKˆÈÛÜ›\ÚYÛ˜[È‹‹Ø\KİÛÜ›\ÚYÛ˜[È‹È][\Îˆ×KÛİ\˜Ù\Îˆ×HWKˆÈ\Ë\][İ\È‹‹Ø\Kİ\ËÜ][İ\ÏØÛÙ\Ï]\Ó‘\ÒS–\Ñ’H‹È][\Îˆ×HWKˆÈ˜K\İØÚË\][İ\È‹‹Ø\KØK\İØÚËÜ][İ\ÏØÛÙ\Ï\ÚKÚÌŞŒÎNLKŞŒÎNLˆ‹È][\Îˆ×HWKˆÈš[™\İK]™[™È‹‹Ø\KØK\İØÚËÚ[™\İK]™[™È‹È›İÜÎˆ×HWKˆÈ\››İ™\‹]Ü‹‹Ø\KØK\İØÚËİ\››İ™\‹]Ü‹È][\Îˆ×HWKˆÈ™\šYšXØ][Û‹\™\İ[È‹‹Ø\Kİ™\šYšXØ][Û‹\™\İ[È‹È][\Îˆ×HWK—NÂ˜ÛÛœİ]HHØš™Xİ™œ›ÛQ[šY\Ê]ØZ]›ÛZ\ÙK˜[
-›ØœË›X\
-\Ş[˜È
-Û˜[YK]˜[˜XÚ×JHOˆÛ˜[YK]ØZ]\]J˜[YK]˜[˜XÚÊWJJJNÂ‚‹ËÈÙY\Hİ\˜]Yš]™HÛØ˜[Y]™[[Y\È›Øİ\ÙYˆXXÚØÚY[YÛ˜\Úİ‹ËÈ]XÚ\ÈÛ›HÛÜÙ[HX]Ú[™ÈXY[™\Èœ›ÛHH]\İÚ^Zİ\ˆÚ[™İÎÂ‹ËÈ™]™\ˆ™]Üš]HHY]ÜšX[[˜[\Ú\Èœ›ÛHHÚ[™ÛK\Ûİ\˜ÙHXY[™K‚˜ÛÛœİ›İÈH™]È]J
-NÂ˜ÛÛœİ]™[\]\Ô]H™\ÛÛ™J›ÛİœX›XËÙ]KİÛÜ›Y]™[]\]\ËšœÛÛˆŠNÂ˜ÛÛœİÜXÜÈHÂˆÜ›]^ˆù/"¹§%ß:g#yl%9§*9an_9­mùlè_9¬®z/kŸ:)éºfíß9c§ù¬®y/¦ùn¥ÔPß9.+y.'9a¬¹ê _9ï£¹a¦ËŠº)où.¦‹ÚKˆ™Yˆùï£º e9`ª“ÓPß: e:`©¹gîºaä_9ï£¹fïKÌJ9b¨9 kß:fcy kÊ_9b¨9 kËÌy© ¹ã¡ß:fcy kËÌy© ¹ã¡ß9à®zf-yfïŸ:l£yj yl%9¨.9oàÔÑKÚKˆ\İ^ZY[Èˆùï£¹`.Ÿ9ï£¹fïyfïy`.Ÿ9fïy`.¹¥-¹æâ¹ã¡ßL9nm9§'ùï£¹`.ŸÌ9nm9§'ùï£¹`.Ÿ9ï£¹`.¹¥-¹æâ¹ã¡ù¦ì¹î¯ß9ï£¹`.¹¢ãyceŸ9ï£¹fïy`.¹b.9n ¹g.‹ÚKˆZ[˜\œ˜]]™Nˆùî¬ù£!ß9î¬ù¥«ú/¯¹abß9cb¹kï9/dß:"«ùâaß:"ìy/'ú/¯ŸRKŠŠ9¢¥z-a:-a9§+9o 9¥+ß9ë¥ùb¦Ê_ÓÖÚKˆ][\ˆÌÌyalùê#ŸÌz, ù§é_TÕŸ9.+yï£¹îãú-.9.+yï£º-.9¦$ú,"9b)9ï£¹fïKÌyalùê#Ÿ9alùê#‹Ìyï£¹fï_:/æùcèù.©ùdày®!yce_:fcyê#¹®!yceKÚKŸNÂ˜ÛÛœİÚYÛ˜[ÈH
-]VÈÛÜ›\ÚYÛ˜[È—OËš][\È×JKœÛXÙJ
-NÂ˜ÛÛœİİ]Ù™ˆH›İË™Ù][YJ
-HHˆ
-ˆŒ
-ˆŒ
-ˆLÂ˜ÛÛœİ\]\ÈHßNÂ™›Üˆ
-ÛÛœİÙ]™[Y]\›—HÙˆØš™Xİ™[šY\ÊÜXÜÊJHÂˆÛÛœİX]ÚYHÚYÛ˜[Ë™š[\Š
-ÚYÛ˜[
-HOˆÂˆÛÛœİ^H	ÜÚYÛ˜[]HˆŸH	ÜÚYÛ˜[œİ[[X\HˆŸH	ÊÚYÛ˜[œÛİ\˜Ù\È×JK›X\
+const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
+const outputDir = resolve(root, "public/data/snapshots");
+const apiOrigin = (process.env.MARKET_DATA_ORIGIN || "https://market-notes-c2605.sugarytulip8192.chatgpt.site").replace(/\/$/, "");
+const headers = { "user-agent": "MarketNotesSnapshot/1.0 (+public market dashboard)" };
 
-Ûİ\˜ÙJHOˆÛİ\˜ÙK]HˆŠKš›Ú[ŠˆŠ_XÂˆÛÛœİ[YHH]Kœ\œÙJÚYÛ˜[[YHˆŠNÂˆ™]\›ˆ]\›‹\İ
-^
-H	‰ˆ[X™\‹š\Ñš[š]J[YJH	‰ˆ[YHH›İË™Ù][YJ
-H	‰ˆ[YHHİ]Ù™ÂˆJKœÛÜ
+await mkdir(outputDir, { recursive: true });
 
-KŠHOˆ]Kœ\œÙJ‹[YHˆŠHH]Kœ\œÙJK[YHˆŠJBˆ™š[\Š
-][K[™^\İ
-HOˆ\İ™š[™[™^
+async function readPrevious(name) {
+  try { return JSON.parse(await readFile(resolve(outputDir, `${name}.json`), "utf8")); }
+  catch { return null; }
+}
 
-Ø[™Y]JHOˆØ[™Y]K]HOOH][K]JHOOH[™^
-BˆœÛXÙJÊBˆ›X\
+async function fetchJson(path) {
+  let lastError;
+  for (let attempt = 0; attempt < 3; attempt += 1) {
+    try {
+      const response = await fetch(new URL(path, `${apiOrigin}/`), { headers, signal: AbortSignal.timeout(20000) });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      return await response.json();
+    } catch (error) {
+      lastError = error;
+      if (attempt < 2) await new Promise((resolveDelay) => setTimeout(resolveDelay, 1200 * (attempt + 1)));
+    }
+  }
+  throw lastError || new Error("fetch failed");
+}
 
-ÚYÛ˜[
-HOˆ
-Âˆ]Nˆİš[™ÊÚYÛ˜[]H¹ak9o 9oêú+«ÈŠKœÛXÙJN
-Kˆİ[[X\Nˆİš[™ÊÚYÛ˜[œİ[[X\HˆŠKœÛXÙJL
-KˆÛİ\˜ÙNˆİš[™ÊÚYÛ˜[œÛİ\˜ÙH
-ÚYÛ˜[œÛİ\˜Ù\È×JK›X\
+async function update(name, path, fallback = {}) {
+  try {
+    const payload = await fetchJson(path);
+    await writeFile(resolve(outputDir, `${name}.json`), `${JSON.stringify(payload, null, 2)}\n`);
+    console.log(`${name}: refreshed`);
+    return payload;
+  } catch (error) {
+    const previous = await readPrevious(name);
+    if (previous) {
+      console.warn(`${name}: keeping previous snapshot (${error.message})`);
+      return previous;
+    }
+    const payload = { ...fallback, fetchedAt: null, stale: true, error: "å…¬å¼€æ•°æ®æºæš‚æ—¶æ— æ³•è¯»å–" };
+    await writeFile(resolve(outputDir, `${name}.json`), `${JSON.stringify(payload, null, 2)}\n`);
+    console.warn(`${name}: wrote empty fallback (${error.message})`);
+    return payload;
+  }
+}
 
-Ûİ\˜ÙJHOˆÛİ\˜ÙKœÛİ\˜ÙJK™š[\Š›ÛÛX[ŠKš›Ú[Š¸à HŠH¹ak9o 9§iy®¤ŠKˆ[YNˆÚYÛ˜[[YH[ˆ\›ˆÚYÛ˜[\›[ˆ™YÚ[ÛˆÚYÛ˜[œ™YÚ[Ûˆˆ‹ˆ™\šYšXØ][ÛˆÚYÛ˜[œÛİ\˜ÙPÛİ[ˆHÈ¹i&¹®¤9d#9¢©{ï#9.ãzg 9¨.:j£ˆˆ¹cey®¤9/èy kûï#9o¡y¨.:j£‹ˆJJNÂˆ\]\ÖÙ]™[YHHÂˆ][\ÎˆX]ÚYˆ›İNˆX]ÚY›[™İÈ¹.éy."ù..º/áùc®Í¹l#ù¥í¹ak9o 9oêú+«ùæ¡9..úh¦9c.zacyîäù§§;ï#9l&¹§*º!ê¹bª9b)9k¦¹.¢ù.í¹ç'ù`aûï&ùc§ù§"yb!¹§¤9.#ºj£:+àzeê9©æù/çy£ y.#ycæ8à ˆ‚ˆˆº/áùc®Í¹l#ù¥í¹§*¹¨à9í(¹b,9.#º+éy.¢ù.í¹æí9£©yæî9alùæ¡9¥¬9ak9o 9oêú+«ûï&ùc§ù§"yb!¹§¤9.#ºj£:+àzeê9©æù/çy£ y.#ycæ8à ˆ‹ˆNÂŸB˜ÛÛœİ]™[\]TÛ˜\ÚİHÂˆ™]ÚY]ˆ›İËÒTÓÔİš[™Ê
-KˆÚ[™İÒİ\œÎˆ‹ˆØÛÜNˆ¹.áz-çú.*¹c§ù§"y.¥9§hyaj9ä ù.¢ù.í¹..úh¦‹ˆ][\Îˆ\]\ËŸNÂ˜]ØZ]Üš]Qš[J]™[\]\Ô]	Ò”ÓÓ‹œİš[™ÚYJ]™[\]TÛ˜\Úİ[Š_W˜
-NÂ˜ÛÛœÛÛK›ÙÊÛÜ›Y]™[]\]\Îˆ™Yœ™\ÚY	ÓØš™Xİ˜[Y\Ê\]\ÊK™š[\Š
-][JHOˆ][Kš][\Ë›[™İ
-K›[™İKÍH[Y\È
-Ú^Zİ\ˆÚ[™İÊX
-NÂ‚˜ÛÛœİÙXİÜœÈH
-]VÈš[™\İK]™[™È—Kœ›İÜÈ×JBˆœÛXÙJ
-KœÛÜ
+const jobs = [
+  ["news", "/api/news?batch=0", { items: [], sources: [] }],
+  ["research", "/api/research", { items: [], sources: [] }],
+  ["world-signals", "/api/world-signals", { items: [], sources: [] }],
+  ["us-quotes", "/api/us/quotes?codes=usNDX,usINX,usDJI", { items: [] }],
+  ["a-stock-quotes", "/api/a-stock/quotes?codes=sh000001,sh000300,sz399001,sz399006", { items: [] }],
+  ["industry-trends", "/api/a-stock/industry-trends", { rows: [] }],
+  ["turnover-top", "/api/a-stock/turnover-top", { items: [] }],
+  ["verification-results", "/api/verification-results", { items: [] }],
+];
+const data = Object.fromEntries(await Promise.all(jobs.map(async ([name, path, fallback]) => [name, await update(name, path, fallback)])));
 
-KŠHOˆ[X™\Š‹˜Ú[™ÙTİ
-HH[X™\ŠK˜Ú[™ÙTİ
-JKœÛXÙJL
-NÂ˜ÛÛœİ™]š[İ\ÔİØÚÜÈH]ØZ]™XY™]š[İ\Êš[™\İK\İØÚÜÈŠNÂ˜ÛÛœİPÛÙHHßNÂ™›Üˆ
-]Ù™œÙ]HÈÙ™œÙ]ÙXİÜœË›[™İÈÙ™œÙ]
-ÏH
-HÂˆÛÛœİ˜]ÚHÙXİÜœËœÛXÙJÙ™œÙ]Ù™œÙ]
-È
-NÂˆÛÛœİ™\İ[ÈH]ØZ]›ÛZ\ÙK˜[
-˜]Ú›X\
-\Ş[˜È
-ÙXİÜŠHOˆÂˆÛÛœİÛÙHHİš[™ÊÙXİÜ‹˜ÛÙHˆŠKÕ\\Ø\ÙJ
-NÂˆYˆ
-XÛÙJH™]\›ˆ[ÂˆHÂˆÛÛœİ^[ØYH]ØZ]™]ÚœÛÛŠØ\KØK\İØÚËÚ[™\İK\İØÚÜÏØÛÙOIÙ[˜ÛÙUT’PÛÛ\Û™[
-ÛÙJ_X
-NÂˆ™]\›ˆØÛÙK^[ØYNÂˆHØ]Ú
-\œ›ÜŠHÂˆÛÛœÛÛKØ\›Š[™\İK\İØÚÜÈ	ØÛÙ_Nˆ	Ù\œ›Ü‹›Y\ÜØYÙ_X
-NÂˆ™]\›ˆØÛÙK™]š[İ\ÔİØÚÜÏË˜PÛÙOË–ØÛÙWHÈ][\Îˆ×HWNÂˆBˆJJNÂˆ›Üˆ
-ÛÛœİ™\İ[Ùˆ™\İ[ÊHYˆ
-™\İ[
-HPÛÙVÜ™\İ[ÌWHH™\İ[ÌWNÂŸB˜ÛÛœİ[™\İTİØÚÜÈHÂˆÛİ\˜ÙNˆ¹.'9¥®z-(¹kã9ak9o :(c9 áH‹ˆ™]ÚY]ˆ™]È]J
-KÒTÓÔİš[™Ê
-KˆPÛÙKˆ›İNˆ¹..¹aãùl#ùk¦¹¥íºaáúfáº-'ú/o{ï#9ï$ùkf9odùbcy­ª9naybcyc`z(c9.&¹æ¡9¢$9b!º ¨z(c9 áxà ˆ‹ŸNÂ˜]ØZ]Üš]Qš[J™\ÛÛ™Jİ]]\‹š[™\İK\İØÚÜËšœÛÛˆŠK	Ò”ÓÓ‹œİš[™ÚYJ[™\İTİØÚÜË[Š_W˜
-NÂ˜ÛÛœÛÛK›ÙÊ[™\İK\İØÚÜÎˆ™Yœ™\ÚY	ÓØš™XİšÙ^\ÊPÛÙJK›[™İHÙXİÜˆÛ˜\ÚİØ
-NÂ
+// Keep the curated five global-event themes focused. Each scheduled snapshot
+// attaches only closely matching headlines from the latest six-hour window;
+// never rewrite the editorial analysis from a single-source headline.
+const now = new Date();
+const eventUpdatesPath = resolve(root, "public/data/world-event-updates.json");
+const topics = {
+    hormuz: /ä¼Šæœ—|éœå°”æœ¨å…¹|æµ·å³¡|æ²¹è½®|è§¦é›·|åŸæ²¹ä¾›åº”|OPEC|ä¸­ä¸œå†²çª|ç¾å†›.*è¥¿äºš/i,
+    fed: /ç¾è”å‚¨|FOMC|è”é‚¦åŸºé‡‘|ç¾å›½.{0,8}(åŠ æ¯|é™æ¯)|åŠ æ¯.{0,8}æ¦‚ç‡|é™æ¯.{0,8}æ¦‚ç‡|ç‚¹é˜µå›¾|é²å¨å°”|æ ¸å¿ƒPCE/i,
+    "ust-yields": /ç¾å€º|ç¾å›½å›½å€º|å›½å€ºæ”¶ç›Šç‡|10å¹´æœŸç¾å€º|30å¹´æœŸç¾å€º|ç¾å€ºæ”¶ç›Šç‡æ›²çº¿|ç¾å€ºæ‹å–|ç¾å›½å€ºåˆ¸å¸‚åœº/i,
+    ainarrative: /çº³æŒ‡|çº³æ–¯è¾¾å…‹|åŠå¯¼ä½“|èŠ¯ç‰‡|è‹±ä¼Ÿè¾¾|AI.*(æŠ•èµ„|èµ„æœ¬å¼€æ”¯|ç®—åŠ›)|SOXX/i,
+    xitrump: /301å…³ç¨|301è°ƒæŸ¥|USTR|ä¸­ç¾ç»è´¸|ä¸­ç¾è´¸æ˜“è°ˆåˆ¤|ç¾å›½.{0,8}å…³ç¨|å…³ç¨.{0,8}ç¾å›½|è¿›å£äº§å“æ¸…å•|é™ç¨æ¸…å•/i,
+};
+const signals = (data["world-signals"]?.items || []).slice();
+const cutoff = now.getTime() - 6 * 60 * 60 * 1000;
+const updates = {};
+for (const [eventId, pattern] of Object.entries(topics)) {
+  const matched = signals.filter((signal) => {
+    const text = `${signal.title || ""} ${signal.summary || ""} ${(signal.sources || []).map((source) => source.title || "").join(" ")}`;
+    const time = Date.parse(signal.time || "");
+    return pattern.test(text) && Number.isFinite(time) && time <= now.getTime() && time >= cutoff;
+  }).sort((a, b) => Date.parse(b.time || "") - Date.parse(a.time || ""))
+    .filter((item, index, list) => list.findIndex((candidate) => candidate.title === item.title) === index)
+    .slice(0, 3)
+    .map((signal) => ({
+      title: String(signal.title || "å…¬å¼€å¿«è®¯").slice(0, 180),
+      summary: String(signal.summary || "").slice(0, 500),
+      source: String(signal.source || (signal.sources || []).map((source) => source.source).filter(Boolean).join("ã€") || "å…¬å¼€æ¥æº"),
+      time: signal.time || null,
+      url: signal.url || null,
+      region: signal.region || "",
+      verification: signal.sourceCount > 1 ? "å¤šæºåŒæŠ¥ï¼Œä»éœ€æ ¸éªŒ" : "å•æºä¿¡æ¯ï¼Œå¾…æ ¸éªŒ",
+    }));
+  updates[eventId] = {
+    items: matched,
+    note: matched.length ? "ä»¥ä¸‹ä¸ºè¿‡å»6å°æ—¶å…¬å¼€å¿«è®¯çš„ä¸»é¢˜åŒ¹é…ç»“æœï¼Œå°šæœªè‡ªåŠ¨åˆ¤å®šäº‹ä»¶çœŸå‡ï¼›åŸæœ‰åˆ†æä¸éªŒè¯é—¨æ§›ä¿æŒä¸å˜ã€‚"
+      : "è¿‡å»6å°æ—¶æœªæ£€ç´¢åˆ°ä¸è¯¥äº‹ä»¶ç›´æ¥ç›¸å…³çš„æ–°å…¬å¼€å¿«è®¯ï¼›åŸæœ‰åˆ†æä¸éªŒè¯é—¨æ§›ä¿æŒä¸å˜ã€‚",
+  };
+}
+const eventUpdateSnapshot = {
+  fetchedAt: now.toISOString(),
+  windowHours: 6,
+  scope: "ä»…è·Ÿè¸ªåŸæœ‰äº”æ¡å…¨çƒäº‹ä»¶ä¸»é¢˜",
+  items: updates,
+};
+await writeFile(eventUpdatesPath, `${JSON.stringify(eventUpdateSnapshot, null, 2)}\n`);
+console.log(`world-event-updates: refreshed ${Object.values(updates).filter((item) => item.items.length).length}/5 themes (six-hour window)`);
+
+const sectors = (data["industry-trends"].rows || [])
+  .slice().sort((a, b) => Number(b.changePct || 0) - Number(a.changePct || 0)).slice(0, 10);
+const previousStocks = await readPrevious("industry-stocks");
+const byCode = {};
+for (let offset = 0; offset < sectors.length; offset += 4) {
+  const batch = sectors.slice(offset, offset + 4);
+  const results = await Promise.all(batch.map(async (sector) => {
+    const code = String(sector.code || "").toUpperCase();
+    if (!code) return null;
+    try {
+      const payload = await fetchJson(`/api/a-stock/industry-stocks?code=${encodeURIComponent(code)}`);
+      return [code, payload];
+    } catch (error) {
+      console.warn(`industry-stocks ${code}: ${error.message}`);
+      return [code, previousStocks?.byCode?.[code] || { items: [] }];
+    }
+  }));
+  for (const result of results) if (result) byCode[result[0]] = result[1];
+}
+const industryStocks = {
+  source: "ä¸œæ–¹è´¢å¯Œå…¬å¼€è¡Œæƒ…",
+  fetchedAt: new Date().toISOString(),
+  byCode,
+  note: "ä¸ºå‡å°å®šæ—¶é‡‡é›†è´Ÿè½½ï¼Œç¼“å­˜å½“å‰æ¶¨å¹…å‰åè¡Œä¸šçš„æˆåˆ†è‚¡è¡Œæƒ…ã€‚",
+};
+await writeFile(resolve(outputDir, "industry-stocks.json"), `${JSON.stringify(industryStocks, null, 2)}\n`);
+console.log(`industry-stocks: refreshed ${Object.keys(byCode).length} sector snapshots`);
